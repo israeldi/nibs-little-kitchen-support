@@ -118,6 +118,23 @@
     .game-image { display: block; width: 100%; height: auto; }
     figcaption { margin-top: .9rem; font-size: .94rem; color: var(--muted); }
     .caption-title { color: var(--teal); font-weight: 750; }
+    .gameplay-preview {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(1.25rem, 5vw, 4rem);
+      padding-block: clamp(1.5rem, 4vw, 3rem);
+      border-top: 1px solid var(--line);
+    }
+    .gameplay-preview video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: .65rem;
+      background: var(--teal);
+    }
+    .gameplay-preview .hero-install { display: inline-flex; min-height: 44px; align-items: center; font-weight: 750; }
+    .gameplay-preview .video-file { display: inline-block; margin-top: .75rem; font-size: .94rem; }
     .story { padding-block: 2rem clamp(3.5rem, 7vw, 6rem); }
     .section-intro { max-width: 39rem; margin-bottom: 2.5rem; }
     .section-intro p { color: var(--muted); font-size: 1.1rem; }
@@ -149,7 +166,7 @@
     @media (max-width: 760px) {
       .wrap { width: min(100% - 2rem, 36rem); }
       .site-header { align-items: flex-start; flex-direction: column; gap: .7rem; }
-      .hero, .story-grid, .parent-heading, .offer-grid { grid-template-columns: 1fr; }
+      .hero, .gameplay-preview, .story-grid, .parent-heading, .offer-grid { grid-template-columns: 1fr; }
       .hero { gap: 1.5rem; padding-block-start: 1.5rem; }
       .hero-heading, .hero-copy, .hero > figure { grid-column: auto; grid-row: auto; }
       h1 { max-width: 10ch; font-size: clamp(3.2rem, 13vw, 4.8rem); }
@@ -181,7 +198,7 @@
         <p class="hero-intro">A pretend cooking game for kids on iPhone and iPad.</p>
         <div class="hero-actions">
           <a class="hero-install" href="https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&amp;ct=official-site-nov17&amp;mt=8" rel="noreferrer">Try free on the App Store</a>
-          <a href="assets/nibs-little-kitchen-gameplay-build-76.mp4" aria-label="Watch gameplay (29 seconds, silent)">Watch gameplay</a>
+          <a href="#gameplay-preview">Watch gameplay</a>
         </div>
         <p>Choose a food, cut it, cook it, then see how your diner reacts when you serve it.</p>
         <p>Free play starts with Nib and Mira, six foods, all the tools and seasonings. No ads.</p>
@@ -193,6 +210,20 @@
         </a>
         <figcaption><span class="caption-title">Choose, then cut.</span> Actual gameplay after cutting and moving a carrot piece.</figcaption>
       </figure>
+    </section>
+    <section class="gameplay-preview wrap" id="gameplay-preview" aria-labelledby="gameplay-title" tabindex="-1">
+      <div>
+        <video controls playsinline preload="none" poster="assets/01-slice.png" width="1280" height="590"
+               aria-label="Nib’s Little Kitchen gameplay, 29 seconds, silent">
+          <source src="assets/nibs-little-kitchen-gameplay-build-76.mp4" type="video/mp4">
+        </video>
+        <a class="video-file" href="assets/nibs-little-kitchen-gameplay-build-76.mp4">Open video file</a>
+      </div>
+      <div>
+        <h2 id="gameplay-title">Watch the kitchen in action.</h2>
+        <p>Choose an ingredient, slice it, cook it in the pan, and serve it to Mira. This 29-second clip is silent.</p>
+        <a class="hero-install" href="https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&amp;ct=official-site-nov17&amp;mt=8" rel="noreferrer">Try free on the App Store</a>
+      </div>
     </section>
     <section class="story wrap" id="the-kitchen" aria-labelledby="story-title">
       <div class="section-intro">
