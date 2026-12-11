@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://israeldi.github.io/nibs-little-kitchen-support/</loc></url>
   <url><loc>https://israeldi.github.io/nibs-little-kitchen-support/support.html</loc></url>
   <url><loc>https://israeldi.github.io/nibs-little-kitchen-support/privacy.html</loc></url>
+  <url>
+    <loc>https://israeldi.github.io/nibs-little-kitchen-support/gameplay.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://israeldi.github.io/nibs-little-kitchen-support/assets/01-slice.png</video:thumbnail_loc>
+      <video:title>Watch Nib’s Little Kitchen Gameplay</video:title>
+      <video:description>See actual iPhone gameplay as a carrot is sliced, cooked in a pan, and served to Mira. The clip is silent.</video:description>
+      <video:content_loc>https://israeldi.github.io/nibs-little-kitchen-support/assets/nibs-little-kitchen-gameplay-build-76.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+    </video:video>
+  </url>
 </urlset>
