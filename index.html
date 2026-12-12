@@ -114,7 +114,7 @@
     .hero-install:hover { text-decoration: underline; }
     .text-link { display: inline-block; margin-top: .5rem; font-weight: 750; }
     figure { margin: 0; }
-    .image-link { display: block; }
+    .image-link, .image-link picture { display: block; }
     .game-image { display: block; width: 100%; height: auto; }
     figcaption { margin-top: .9rem; font-size: .94rem; color: var(--muted); }
     .caption-title { color: var(--teal); font-weight: 750; }
@@ -206,14 +206,19 @@
       </div>
       <figure>
         <a class="image-link" href="assets/01-slice.png" aria-label="View the cutting screenshot at full size">
-          <img class="game-image" src="assets/01-slice.png" width="2622" height="1206" alt="Two separated carrot pieces on a wooden cutting board in Nib’s Little Kitchen, with Move food selected and the Slice control visible.">
+          <picture>
+            <source type="image/webp"
+              srcset="assets/01-slice-640.webp 640w, assets/01-slice-1200.webp 1200w, assets/01-slice-1800.webp 1800w"
+              sizes="(max-width: 38rem) calc(100vw - 2rem), (max-width: 760px) 36rem, (max-width: 1168px) calc(49vw - 1.55rem), 34rem">
+            <img class="game-image" src="assets/01-slice.png" width="2622" height="1206" alt="Two separated carrot pieces on a wooden cutting board in Nib’s Little Kitchen, with Move food selected and the Slice control visible." fetchpriority="high">
+          </picture>
         </a>
         <figcaption><span class="caption-title">Choose, then cut.</span> Actual gameplay after cutting and moving a carrot piece.</figcaption>
       </figure>
     </section>
     <section class="gameplay-preview wrap" id="gameplay-preview" aria-labelledby="gameplay-title" tabindex="-1">
       <div>
-        <video controls playsinline preload="none" poster="assets/01-slice.png" width="1280" height="590"
+        <video controls playsinline preload="none" poster="assets/01-slice-poster.jpg" width="1280" height="590"
                aria-label="Nib’s Little Kitchen gameplay, 29 seconds, silent">
           <source src="assets/nibs-little-kitchen-gameplay-build-76.mp4" type="video/mp4">
         </video>
@@ -236,14 +241,24 @@
         <figure>
           <span class="step">02 — Cook</span>
           <a class="image-link" href="assets/02-cook.png" aria-label="View the cooking screenshot at full size">
-            <img class="game-image" src="assets/02-cook.png" width="2622" height="1206" alt="Two carrot pieces with browning marks in the frying pan in Nib’s Little Kitchen." loading="lazy">
+            <picture>
+              <source type="image/webp"
+                srcset="assets/02-cook-640.webp 640w, assets/02-cook-1200.webp 1200w, assets/02-cook-1800.webp 1800w"
+                sizes="(max-width: 38rem) calc(100vw - 2rem), (max-width: 760px) 36rem, (max-width: 1168px) calc(50vw - 2.6rem), 34rem">
+              <img class="game-image" src="assets/02-cook.png" width="2622" height="1206" alt="Two carrot pieces with browning marks in the frying pan in Nib’s Little Kitchen." loading="lazy">
+            </picture>
           </a>
           <figcaption><span class="caption-title">Watch your food change.</span> The carrot pieces in the pan during actual gameplay.</figcaption>
         </figure>
         <figure>
           <span class="step">03 — Serve</span>
           <a class="image-link" href="assets/03-serve.png" aria-label="View the serving screenshot at full size">
-            <img class="game-image" src="assets/03-serve.png" width="2622" height="1206" alt="Mira sits behind a plate with a cooked carrot piece, with her response shown beside her in Nib’s Little Kitchen." loading="lazy">
+            <picture>
+              <source type="image/webp"
+                srcset="assets/03-serve-640.webp 640w, assets/03-serve-1200.webp 1200w, assets/03-serve-1800.webp 1800w"
+                sizes="(max-width: 38rem) calc(100vw - 2rem), (max-width: 760px) 36rem, (max-width: 1168px) calc(50vw - 2.6rem), 34rem">
+              <img class="game-image" src="assets/03-serve.png" width="2622" height="1206" alt="Mira sits behind a plate with a cooked carrot piece, with her response shown beside her in Nib’s Little Kitchen." loading="lazy">
+            </picture>
           </a>
           <figcaption><span class="caption-title">See Mira’s response.</span> Bring your creation to the table. Actual gameplay after an accepted bite.</figcaption>
         </figure>
