@@ -1,11 +1,20 @@
-# Nib’s Little Kitchen — support and privacy
+# Nib’s Little Kitchen
 
-Public, static legal/support pages only. The game and its assets are not hosted in this repository.
+The official website for Nib’s Little Kitchen, a pretend cooking game for children on iPhone and iPad. This repository contains the public website, actual gameplay media, help for grown-ups, and the privacy policy.
 
-- `index.html`: support/privacy directory
-- `support.html`: parent help and restoration instructions
-- `privacy.html`: published privacy policy
+- [Explore Nib’s Little Kitchen](https://israeldi.github.io/nibs-little-kitchen-support/)
+- [Watch the silent gameplay clip with its visual transcript](https://israeldi.github.io/nibs-little-kitchen-support/gameplay.html)
+- [Get Nib’s Little Kitchen on the App Store](https://apps.apple.com/us/app/nibs-little-kitchen/id6829138641)
 
-GitHub Pages publishes the root of `main`. No application JavaScript, tracking scripts, remote fonts, forms, billing SDKs or gameplay runtime are included. GitHub hosting handles visitor requests under its own policies; see the policy page.
+## Help for grown-ups
+
+- [Restore Full Kitchen](https://israeldi.github.io/nibs-little-kitchen-support/support.html#restore-full-kitchen)
+- [Find a saved kitchen](https://israeldi.github.io/nibs-little-kitchen-support/support.html#saved-kitchens)
+- [Read the full support page](https://israeldi.github.io/nibs-little-kitchen-support/support.html)
+- [Read the privacy policy](https://israeldi.github.io/nibs-little-kitchen-support/privacy.html)
+
+## Site maintenance
+
+GitHub Pages publishes the root of `main`. The public site includes a [sitemap](https://israeldi.github.io/nibs-little-kitchen-support/sitemap.xml). No application JavaScript, tracking scripts, remote fonts, forms, billing SDKs or gameplay runtime are included. GitHub hosting handles visitor requests under its own policies. See the privacy policy for hosting information.
 
 The privacy page is exported from the app’s structured privacy-policy source. Future policy edits should keep that source and these public disclosures consistent.
