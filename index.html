@@ -192,6 +192,14 @@
     .price small { display: block; margin-top: .4rem; font-size: .85rem; font-weight: 500; letter-spacing: 0; }
     .offer p:last-child { margin-bottom: 0; }
     .offer-detail { color: var(--muted); font-size: .94rem; }
+    .offer-compare { margin-top: 1.5rem; }
+    .offer-compare summary { width: fit-content; min-height: 44px; padding: .5rem 0; font-weight: 750; cursor: pointer; }
+    .offer-compare summary:focus-visible { outline: 3px solid var(--teal); outline-offset: 5px; border-radius: 3px; }
+    .offer-compare table { width: 100%; margin-top: 1rem; border-collapse: collapse; table-layout: fixed; font-size: .94rem; }
+    .offer-compare caption { text-align: left; margin-bottom: .75rem; color: var(--muted); }
+    .offer-compare th, .offer-compare td { padding: .85rem .65rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+    .offer-compare thead th { background: var(--wash); }
+    .offer-compare thead th:first-child { width: 26%; }
     .availability { max-width: 48rem; margin-top: 2rem; padding-left: 1rem; border-left: 4px solid var(--coral); }
     .availability p { margin-bottom: .5rem; }
     .as-of { color: var(--muted); font-size: .83rem; }
@@ -313,7 +321,7 @@
           <article class="offer" aria-labelledby="free-title">
             <p class="offer-label">Free play</p>
             <h3 id="free-title">Start in the kitchen.</h3>
-            <p>Play with Nib and Mira, six foods, all tools and seasonings.</p>
+            <p>Play with Nib and Mira. Start with tomato, carrot, banana, bread, egg and chicken, plus all tools and seasonings.</p>
             <p class="offer-detail">The app is free. Full Kitchen is an optional purchase.</p>
           </article>
           <article class="offer offer-full" aria-labelledby="full-title">
@@ -321,8 +329,24 @@
             <p class="price">US$4.99 <small>U.S. Full Kitchen price</small></p>
             <p>Unlock the other included foods and characters with one permanent purchase.</p>
             <p class="offer-detail">One purchase. No subscription.</p>
+            <p><a class="text-link" href="support.html#get-full-kitchen">How to get Full Kitchen in the app</a></p>
           </article>
         </div>
+        <details class="offer-compare">
+          <summary>Compare free play and Full Kitchen</summary>
+          <table>
+            <caption>Full Kitchen adds food and character choices. All cooking tools and seasonings are already included free.</caption>
+            <thead><tr><th scope="col">Included</th><th scope="col">Free play</th><th scope="col">Full Kitchen</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Foods</th><td>Tomato, carrot, banana, bread, egg and chicken</td><td>All included foods</td></tr>
+              <tr><th scope="row">Characters</th><td>Nib and Mira</td><td>All included characters</td></tr>
+              <tr><th scope="row">Tools and seasonings</th><td>All included</td><td>All included</td></tr>
+              <tr><th scope="row">Play time limit</th><td>None</td><td>None</td></tr>
+              <tr><th scope="row">Ads or subscriptions</th><td>None</td><td>None</td></tr>
+              <tr><th scope="row">Offline cooking</th><td>Yes</td><td>Yes</td></tr>
+            </tbody>
+          </table>
+        </details>
         <div class="availability" aria-label="Availability status">
           <p><a href="https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&amp;ct=official-site-parents-nov19&amp;mt=8&amp;ppid=a778914f-ca90-4ea1-8d94-a18ea6cee09f" rel="noreferrer"><strong>Try free on the App Store</strong></a></p>
           <p class="as-of">Requires iOS 16 or iPadOS 16 or later.</p>
