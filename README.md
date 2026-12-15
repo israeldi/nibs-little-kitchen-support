@@ -4,6 +4,7 @@ The official website for Nib’s Little Kitchen, a pretend cooking game for chil
 
 - [Explore Nib’s Little Kitchen](https://israeldi.github.io/nibs-little-kitchen-support/)
 - [Watch the silent gameplay clip with its visual transcript](https://israeldi.github.io/nibs-little-kitchen-support/gameplay.html)
+- [Get the press kit and vertical gameplay clip](https://israeldi.github.io/nibs-little-kitchen-support/press.html)
 - [Get Nib’s Little Kitchen on the App Store](https://apps.apple.com/us/app/nibs-little-kitchen/id6829138641)
 
 ## Help for grown-ups
