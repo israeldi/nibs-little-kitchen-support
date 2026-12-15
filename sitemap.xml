@@ -20,6 +20,18 @@
       <video:publication_date>2026-11-19</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://israeldi.github.io/nibs-little-kitchen-support/phone-preview.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://israeldi.github.io/nibs-little-kitchen-support/assets/nib-slice-cook-serve-cover.jpg</video:thumbnail_loc>
+      <video:title>Watch Nib’s Little Kitchen on a Phone</video:title>
+      <video:description>Watch a silent, 19-second iPhone gameplay clip from Nib’s Little Kitchen. Slice a carrot, cook it in a pan, and serve it to Mira.</video:description>
+      <video:content_loc>https://israeldi.github.io/nibs-little-kitchen-support/assets/nib-slice-cook-serve.mp4</video:content_loc>
+      <video:duration>19</video:duration>
+      <video:publication_date>2026-12-15</video:publication_date>
+    </video:video>
+  </url>
   <url><loc>https://israeldi.github.io/nibs-little-kitchen-support/press.html</loc></url>
   <url><loc>https://israeldi.github.io/nibs-little-kitchen-support/printable-menu.html</loc></url>
 </urlset>
