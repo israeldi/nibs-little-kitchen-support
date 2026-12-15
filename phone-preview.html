@@ -91,7 +91,18 @@
   <header><a href="./">Nib’s Little Kitchen</a></header>
   <main>
     <h1>Watch Nib’s Little Kitchen on a Phone</h1>
-    <p><a class="install" aria-describedby="kitchen-offer" href="https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&amp;ct=nib_phone_preview&amp;mt=8" rel="noreferrer">Try free on the App Store</a></p>
+    <p><a id="phone-preview-install" class="install" aria-describedby="kitchen-offer" href="https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&amp;ct=nib_phone_preview&amp;mt=8" rel="noreferrer">Try free on the App Store</a></p>
+    <script>
+      (() => {
+        const sources = new URLSearchParams(window.location.search).getAll("src");
+        if (sources.length === 1 && sources[0] === "pinterest") {
+          const install = document.getElementById("phone-preview-install");
+          const store = new URL(install.href);
+          store.searchParams.set("ct", "nib_pinterest_gameplay");
+          install.href = store.href;
+        }
+      })();
+    </script>
     <div class="watch">
       <video id="video" controls playsinline preload="metadata" width="1080" height="1920"
              poster="assets/nib-slice-cook-serve-cover.jpg"
@@ -105,7 +116,7 @@
         <p><a href="gameplay.html">Watch the longer gameplay clip</a> · <a href="press.html">Press kit</a> · <a href="./#for-parents">Compare free play and Full Kitchen</a></p>
         <details class="share-preview">
           <summary>Share the gameplay preview</summary>
-          <img src="assets/nib-phone-preview-share.jpg" width="1000" height="1500" loading="lazy" alt="Two scenes from Nib’s Little Kitchen show a carrot cooking in a pan and Mira trying the finished dish." data-pin-media="https://israeldi.github.io/nibs-little-kitchen-support/assets/nib-phone-preview-share.jpg" data-pin-url="https://israeldi.github.io/nibs-little-kitchen-support/phone-preview.html">
+          <img src="assets/nib-phone-preview-share.jpg" width="1000" height="1500" loading="lazy" alt="Two scenes from Nib’s Little Kitchen show a carrot cooking in a pan and Mira trying the finished dish." data-pin-media="https://israeldi.github.io/nibs-little-kitchen-support/assets/nib-phone-preview-share.jpg" data-pin-url="https://israeldi.github.io/nibs-little-kitchen-support/phone-preview.html?src=pinterest">
           <p><a href="assets/nib-phone-preview-share.jpg" download>Download the portrait preview image</a></p>
         </details>
       </div>
