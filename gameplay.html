@@ -66,6 +66,10 @@
       background: #233e35;
       border-radius: .7rem;
     }
+    .phone-preview-video {
+      width: min(100%, 20rem);
+      aspect-ratio: 9 / 16;
+    }
     .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.25rem; }
     .install {
       padding: .55rem 1rem;
@@ -86,6 +90,7 @@
       Your browser does not support this video player.
     </video>
     <p id="gameplay-description">In this silent, 29-second iPhone clip, a carrot is sliced on the cutting board, cooked in a pan, and served to Mira.</p>
+    <p><a href="#phone-preview">Watch the 19-second phone preview</a></p>
     <section aria-labelledby="transcript-heading">
       <h2 id="transcript-heading">Visual transcript</h2>
       <ol>
@@ -108,6 +113,16 @@
       <a href="https://www.youtube.com/watch?v=TltfrMKLZdE" rel="noreferrer">Watch on YouTube</a>
       <a href="https://www.instagram.com/nibslittlekitchen/" rel="noreferrer">Follow Nib on Instagram</a>
     </p>
+    <section id="phone-preview" aria-labelledby="phone-preview-heading">
+      <h2 id="phone-preview-heading">Watch on a phone</h2>
+      <video class="phone-preview-video" controls playsinline preload="none" poster="assets/nib-slice-cook-serve-cover.jpg" width="1080" height="1920"
+             aria-label="Play the silent 19-second vertical gameplay preview" aria-describedby="phone-preview-description">
+        <source src="assets/nib-slice-cook-serve.mp4" type="video/mp4">
+        <a href="assets/nib-slice-cook-serve.mp4">Open the vertical gameplay clip</a>
+      </video>
+      <p id="phone-preview-description">Mira waits at the table. A carrot is sliced and cooked in a pan. Mira tries a bite and scrunches her face at the browned edges.</p>
+      <p class="actions"><a class="install" href="https://apps.apple.com/app/apple-store/id6829138641?pt=118613426&amp;ct=nib_gameplay_watch&amp;mt=8" rel="noreferrer">Try free on the App Store</a></p>
+    </section>
   </main>
   <script>
     (() => {
